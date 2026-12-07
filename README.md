@@ -1,20 +1,22 @@
 # 💫 About Me:
-👋 Olá! Sou a Fabiana, desenvolvedora mobile em formação!
+👋 Olá! Sou a Fabiana, analista de dados em formação!
 
 🎓 Atualmente curso Análise e Desenvolvimento de Sistemas na FATEC Mogi das Cruzes.
 
 💻 **Minhas habilidades técnicas incluem:**
-- **Linguagens:** JavaScript/TypeScript, Java, C++, PHP, SQL
+- **Linguagens:** Python, SQL JavaScript/TypeScript, Java, PHP
+- **Dados:** Excel, PowerBI 
 - **Mobile:** React Native, Expo
 - **Back-end:** Node.js, Express.js, TypeORM, APIs REST
 - **Ferramentas:** Axios, Git, GitHub, Postman
 
 🚀 **Atualmente estou:**
-- Aprofundando meus conhecimentos em TypeScript e arquitetura de aplicações móveis
-- Desenvolvendo projetos práticos com React Native e Node.js
-- Explorando boas práticas de desenvolvimento e padrões de design
+- Aprofundando meus conhecimentos em Análise de Dados
+- Desenvolvendo projetos práticos com Python e PowerBI
+- Sem deixar de colocar em prática projetos mobile com React Native + Expo
+- Explorando temas diversificados
 
-🌟 **Acredito** no aprendizado contínuo e na aplicação prática do conhecimento. Sempre aberta a novos desafios e oportunidades para crescer na área de desenvolvimento!
+🌟 **Acredito** no aprendizado contínuo e na aplicação prática do conhecimento. Sempre aberta a novos desafios e oportunidades para crescer na área!
 
 📫 **Vamos conversar?** Sinta-se à vontade para entrar em contato!
 
